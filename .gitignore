@@ -1,0 +1,48 @@
+# ===== Python =====
+venv/
+__pycache__/
+*.pyc
+*.pyd
+
+# ===== 모델 가중치 (설치 시 자동 다운로드, git에 올리지 않음) =====
+*.ckpt
+*.chpt
+*.th
+*.pt
+*.pth
+*.safetensors
+pretrain/hub/
+
+# ===== 실행 시 자동 생성 (configs_backup/data_backup 에서 복원됨) =====
+configs/
+data/*.json
+
+# ===== 작업/임시/출력 =====
+_work/
+_out/
+_diag/
+_selftest/
+tmpdir/
+cache/
+logs/
+temp/
+build/
+input/*
+results/*
+!input/.gitkeep
+!results/.gitkeep
+!pretrain/multi_stem_models/.gitkeep
+!pretrain/single_stem_models/.gitkeep
+!pretrain/vocal_models/.gitkeep
+!pretrain/VR_Models/.gitkeep
+
+# ===== 배포 산출물 / 임시 미디어 =====
+*.zip
+*.flac
+*.wav
+*.mp3
+*.mp4
+
+# ===== 에디터 =====
+.vscode/
+.idea/
