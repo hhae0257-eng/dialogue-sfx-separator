@@ -86,7 +86,10 @@ $models = @(
        name="Bandit (대사/음악/효과음, 142MB)" },
     @{ path="pretrain\vocal_models\model_bs_roformer_ep_317_sdr_12.9755.ckpt";
        url="https://huggingface.co/Sucial/MSST-WebUI/resolve/main/All_Models/vocal_models/model_bs_roformer_ep_317_sdr_12.9755.ckpt";
-       name="BS-Roformer (목소리 추출, 639MB)" }
+       name="BS-Roformer (목소리 추출, 639MB)" },
+    @{ path="pretrain\single_stem_models\dereverb_mel_band_roformer_anvuew_sdr_19.1729.ckpt";
+       url="https://huggingface.co/Sucial/MSST-WebUI/resolve/main/All_Models/single_stem_models/dereverb_mel_band_roformer_anvuew_sdr_19.1729.ckpt";
+       name="Dereverb (리버브 제거, 913MB)" }
 )
 foreach ($m in $models) {
     if (Test-Path $m.path) { Say ("    이미 있음: " + $m.name) Green; continue }
